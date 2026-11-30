@@ -111,7 +111,7 @@
                 <p class="section-kicker">¿Tienes algo en mente?</p>
                 <h2>Hagamos algo<br>que importe.</h2>
             </div>
-            <form class="contact-form" id="contact-form" action="mailto:juliohernandezgz@icloud.com" method="post" enctype="text/plain">
+            <form class="contact-form" id="contact-form">
                 <h3>Cuéntame tu idea</h3>
                 <label for="contact-email">Tu correo</label>
                 <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="tu@email.com" required>
@@ -120,6 +120,7 @@
                 <button class="contact-submit" type="submit">Preparar correo <span aria-hidden="true">↗</span></button>
                 <p class="contact-hint" id="contact-hint">Se abrirá tu aplicación de correo para enviar el mensaje.</p>
             </form>
+            <noscript><p class="contact-hint">Activa JavaScript o escríbeme a <a href="mailto:juliohernandezgz@icloud.com">juliohernandezgz@icloud.com</a>.</p></noscript>
         </div>
         <div class="contact-bottom">
             <div class="contact-links">
@@ -222,7 +223,7 @@
             document.getElementById("cookie-note").remove();
             localStorage.setItem("dakar-cookie-choice", "dismissed");
         });
-        if (localStorage.getItem("dakar-cookie-choice")) document.getElementById("cookie-note").remove();
+        if (!umamiWebsiteId || localStorage.getItem("dakar-cookie-choice")) document.getElementById("cookie-note").remove();
         document.getElementById("year").textContent = new Date().getFullYear();
 
         let toastTimer;

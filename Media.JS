@@ -8,31 +8,24 @@ const mediaAssets = {
         fallback: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1500&q=85"
     },
     materiaViva: {
-        path: "Media/Microduck-01.jpeg",
         fallback: "https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1200&q=85"
     },
     luzDeNoche: {
-        path: "Media/Microduck-01.jpeg",
         fallback: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1000&q=85"
     },
     puntoDeFuga: {
-        path: "Media/Microduck-01.jpeg",
         fallback: "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1000&q=85"
     },
     ritmoNatural: {
-        path: "Media/Microduck-01.jpeg",
         fallback: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=85"
     },
     estudio: {
-        path: "Media/Microduck-01.jpeg",
         fallback: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
     },
     proceso: {
-        path: "Media/Microduck-01.jpeg",
         fallback: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1000&q=85"
     },
     apuntes: {
-        path: "Media/Microduck-01.jpeg",
         fallback: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85"
     }
 };
@@ -44,7 +37,7 @@ window.siteMedia = Object.fromEntries(
         name,
         {
             ...asset,
-            background: useLocalMedia
+            background: useLocalMedia && asset.path
                 ? `url("${asset.path}"), url("${asset.fallback}")`
                 : `url("${asset.fallback}")`
         }
