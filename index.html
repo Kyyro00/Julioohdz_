@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111110">
+    <meta name="description" content="Dakar.Proj">
+    <title>Dakar.Proj</title>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="Style.CSS">
+    <link rel="stylesheet" href="Animations.CSS">
+    <script>
+        const umamiWebsiteId = "";
+        if (umamiWebsiteId) {
+            const analyticsScript = document.createElement("script");
+            analyticsScript.src = "https://cloud.umami.is/script.js";
+            analyticsScript.dataset.websiteId = umamiWebsiteId;
+            document.head.append(analyticsScript);
+        }
+    </script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="wordmark" href="#inicio" aria-label="Dakar.Proj, inicio"><span class="mark">D</span> DAKAR.PROJ</a>
+        <div class="header-actions">
+            <a class="nav-link" href="#trabajo">Proyectos</a>
+            <a class="nav-link" href="#estudio">Estudio</a>
+            <button class="icon-button" id="search-open" aria-label="Abrir búsqueda"><span aria-hidden="true">⌕</span></button>
+            <button class="icon-button" id="menu-open" aria-label="Abrir menú"><span class="menu-lines" aria-hidden="true"></span></button>
+        </div>
+    </header>
+
+    <main id="inicio">
+        <section class="hero" data-media="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <p class="eyebrow">Estudio creativo y técnico · Desde 2025</p>
+                <h1 id="hero-title">Pensado<br>desde dentro.</h1>
+            </div>
+            <a class="hero-bottom" href="#trabajo"><span class="scroll-cue">Desliza para descubrir</span><span class="scroll-line"></span></a>
+        </section>
+
+        <section class="intro" id="estudio">
+            <div>
+                <p class="section-kicker">Creatividad en movimiento</p>
+                <h2>Diseñamos proyectos que despiertan curiosidad y hacen que el cliente se quede contigo.</h2>
+            </div>
+            <p class="intro-copy">Un equipo pequeño con una mirada amplia. Unimos dirección creativa, arte audiovisual, tecnología e ingenieríapara crear proyectos geniales.</p>
+        </section>
+
+        <section class="work-section" id="trabajo">
+            <div class="section-heading">
+                <div><p class="section-kicker"></p><h2>Proyectos</h2></div>
+                <a class="text-link" href="#proyectos">Explorar selección <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="featured-grid" id="proyectos">
+                <button class="project-card" data-title="Te0.2" data-kind="Asistente inteligente siempre contigo" data-image="Te0.2" data-description="Un dispositivo que vive contigo y te acompaña en tu día a día.">
+                    <span class="image" data-media="Te0.2"></span>
+                    <span class="project-copy"><span><strong>Te0.2</strong><small>Un acompañante en tu día a día</small></span><span class="project-meta">Project · 2025</span></span>
+                </button>
+                <button class="project-card" data-title="Materia viva" data-kind="Diseño · Campaña" data-image="materiaViva" data-description="Color, forma y movimiento se encuentran en una campaña para una nueva generación.">
+                    <span class="image" data-media="materiaViva"></span>
+                    <span class="project-copy"><span><strong>Materia viva</strong><small>Una nueva forma de sentir</small></span><span class="project-meta">Diseño · 2025</span></span>
+                </button>
+            </div>
+            <div class="work-grid">
+                <button class="project-card" data-title="Luz de noche" data-kind="Fotografía · Film" data-image="luzDeNoche" data-description="Una exploración de luz, paisaje y quietud a través de la noche.">
+                    <span class="image" data-media="luzDeNoche"></span>
+                    <span class="project-copy"><span><strong>Luz de noche</strong><small>La ciudad después del ruido</small></span><span class="project-meta">Film</span></span>
+                </button>
+                <button class="project-card" data-title="Punto de fuga" data-kind="Identidad · Dirección de arte" data-image="puntoDeFuga" data-description="Un lenguaje gráfico inspirado en el movimiento constante del agua.">
+                    <span class="image" data-media="puntoDeFuga"></span>
+                    <span class="project-copy"><span><strong>Punto de fuga</strong><small>La belleza del movimiento</small></span><span class="project-meta">Identidad</span></span>
+                </button>
+                <button class="project-card" data-title="Ritmo natural" data-kind="Campaña · Contenido" data-image="ritmoNatural" data-description="Una historia sobre volver a lo esencial y encontrar un ritmo propio.">
+                    <span class="image" data-media="ritmoNatural"></span>
+                    <span class="project-copy"><span><strong>Ritmo natural</strong><small>En armonía con el entorno</small></span><span class="project-meta">Campaña</span></span>
+                </button>
+            </div>
+        </section>
+
+        <section class="statement">
+            <p class="section-kicker">Una mirada, muchas posibilidades</p>
+            <h2>Creemos en las ideas que mueven algo más que una pantalla.</h2>
+        </section>
+
+        <section class="clients">
+            <div class="clients-title"><p class="section-kicker">Buenas compañías</p><h2>Colaboraciones</h2><p>Unas cuantas marcas con las que hemos creado.</p></div>
+            <div class="client-list" aria-label="Marcas colaboradoras">
+                <span>Northstar</span><span>Forma</span><span>Monument</span>
+                <span>Sunday Co.</span><span>Fieldwork</span><span>Open Roads</span>
+                <span>Atelier One</span><span>New Ritual</span><span>Wildline</span>
+            </div>
+        </section>
+
+        <section class="news">
+            <div class="news-title">
+                <div><p class="section-kicker">Notas del estudio</p><h2>Historias</h2></div>
+                <a class="text-link" href="#contacto">Más historias <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="news-grid">
+                <a class="news-card" href="#contacto"><span class="news-image" data-media="estudio"></span><p class="section-kicker">Dentro del estudio · 04.06.25</p><h3>Un espacio para dejar que las ideas encuentren su forma.</h3></a>
+                <a class="news-card" href="#contacto"><span class="news-image" data-media="proceso"></span><p class="section-kicker">Proceso · 19.03.25</p><h3>De los primeros trazos a una identidad que respira.</h3></a>
+                <a class="news-card" href="#contacto"><span class="news-image" data-media="apuntes"></span><p class="section-kicker">Apuntes · 12.01.25</p><h3>Mirar con calma también es parte del trabajo.</h3></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="contact" id="contacto">
+        <div class="contact-main">
+            <div>
+                <p class="section-kicker">¿Tienes algo en mente?</p>
+                <h2>Hagamos algo<br>que importe.</h2>
+            </div>
+            <form class="contact-form" id="contact-form" action="mailto:juliohernandezgz@icloud.com" method="post" enctype="text/plain">
+                <h3>Cuéntame tu idea</h3>
+                <label for="contact-email">Tu correo</label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="tu@email.com" required>
+                <label for="contact-question">¿En qué estás pensando?</label>
+                <textarea id="contact-question" name="question" rows="3" required></textarea>
+                <button class="contact-submit" type="submit">Preparar correo <span aria-hidden="true">↗</span></button>
+                <p class="contact-hint" id="contact-hint">Se abrirá tu aplicación de correo para enviar el mensaje.</p>
+            </form>
+        </div>
+        <div class="contact-bottom">
+            <div class="contact-links">
+                <div><p class="footer-small">¿Empezamos una conversación?</p><button id="copy-email">juliohernandezgz@icloud.com</button></div>
+                <a class="footer-small" href="https://www.instagram.com/Julioohdz_/" target="_blank" rel="noopener noreferrer">Instagram · @Julioohdz_ ↗</a>
+            </div>
+            <p class="footer-small">© <span id="year"></span> Dakar.Proj</p>
+            <a class="footer-small" href="#inicio">Volver arriba ↑</a>
+        </div>
+    </footer>
+
+    <div class="overlay" id="menu-overlay" aria-hidden="true">
+        <button class="icon-button overlay-close" data-close aria-label="Cerrar menú">×</button>
+        <nav class="menu-panel" aria-label="Navegación principal">
+            <a href="#trabajo">Proyectos <span>01</span></a>
+            <a href="#estudio">Estudio <span>02</span></a>
+            <a href="#contacto">Contacto <span>03</span></a>
+        </nav>
+    </div>
+    <div class="overlay" id="search-overlay" aria-hidden="true">
+        <button class="icon-button overlay-close" data-close aria-label="Cerrar búsqueda">×</button>
+        <form class="search-panel" id="search-form">
+            <label class="section-kicker" for="search-input">Busca en nuestros proyectos</label>
+            <input id="search-input" type="search" placeholder="Escribe aquí..." autocomplete="off">
+        </form>
+    </div>
+    <div class="overlay" id="project-overlay" aria-hidden="true">
+        <button class="icon-button overlay-close" data-close aria-label="Cerrar proyecto">×</button>
+        <article class="project-dialog">
+            <div class="dialog-image" id="dialog-image"></div>
+            <div class="dialog-copy"><p class="section-kicker" id="dialog-kind"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p></div>
+        </article>
+    </div>
+    <aside class="cookie-note" id="cookie-note" aria-label="Aviso de cookies">
+        <p>Medimos las visitas de forma agregada con Umami.</p>
+        <button id="cookie-dismiss">Entendido</button>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="Media.JS"></script>
+    <script>
+        const overlays = [...document.querySelectorAll(".overlay")];
+        const closeOverlays = () => {
+            overlays.forEach((overlay) => {
+                overlay.classList.remove("open");
+                overlay.setAttribute("aria-hidden", "true");
+            });
+            document.body.classList.remove("locked");
+        };
+        const openOverlay = (id) => {
+            closeOverlays();
+            const overlay = document.getElementById(id);
+            overlay.classList.add("open");
+            overlay.setAttribute("aria-hidden", "false");
+            document.body.classList.add("locked");
+            if (id === "search-overlay") document.getElementById("search-input").focus();
+        };
+
+        document.getElementById("menu-open").addEventListener("click", () => openOverlay("menu-overlay"));
+        document.getElementById("search-open").addEventListener("click", () => openOverlay("search-overlay"));
+        document.querySelectorAll("[data-close]").forEach((button) => button.addEventListener("click", closeOverlays));
+        overlays.forEach((overlay) => {
+            overlay.addEventListener("click", (event) => {
+                if (event.target === overlay) closeOverlays();
+            });
+        });
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") closeOverlays();
+        });
+        document.querySelectorAll(".menu-panel a").forEach((link) => link.addEventListener("click", closeOverlays));
+
+        document.querySelectorAll(".project-card").forEach((card) => {
+            card.addEventListener("click", () => {
+                const image = window.siteMedia[card.dataset.image];
+                document.getElementById("dialog-image").style.backgroundImage = image.background;
+                document.getElementById("dialog-title").textContent = card.dataset.title;
+                document.getElementById("dialog-kind").textContent = card.dataset.kind;
+                document.getElementById("dialog-description").textContent = card.dataset.description;
+                openOverlay("project-overlay");
+            });
+        });
+        document.getElementById("search-form").addEventListener("submit", (event) => event.preventDefault());
+        document.getElementById("search-input").addEventListener("input", (event) => {
+            const query = event.target.value.trim().toLocaleLowerCase("es");
+            document.querySelectorAll(".project-card").forEach((card) => {
+                card.hidden = query && !`${card.dataset.title} ${card.dataset.kind}`.toLocaleLowerCase("es").includes(query);
+            });
+        });
+        document.getElementById("contact-form").addEventListener("submit", (event) => {
+            event.preventDefault();
+            const form = event.currentTarget;
+            const email = form.elements.email.value.trim();
+            const question = form.elements.question.value.trim();
+            const subject = encodeURIComponent("Consulta sobre un proyecto");
+            const body = encodeURIComponent(`Correo: ${email}\n\nPregunta:\n${question}`);
+            window.location.href = `mailto:juliohernandezgz@icloud.com?subject=${subject}&body=${body}`;
+            document.getElementById("contact-hint").textContent = "Tu aplicación de correo debería abrirse con el mensaje preparado.";
+        });
+        document.getElementById("cookie-dismiss").addEventListener("click", () => {
+            document.getElementById("cookie-note").remove();
+            localStorage.setItem("dakar-cookie-choice", "dismissed");
+        });
+        if (localStorage.getItem("dakar-cookie-choice")) document.getElementById("cookie-note").remove();
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        let toastTimer;
+        document.getElementById("copy-email").addEventListener("click", async () => {
+            const toast = document.getElementById("toast");
+            try {
+                await navigator.clipboard.writeText("juliohernandezgz@icloud.com");
+                toast.textContent = "Correo copiado al portapapeles";
+            } catch (error) {
+                toast.textContent = "Escríbeme a juliohernandezgz@icloud.com";
+            }
+            toast.classList.add("show");
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
+        });
+
+    </script>
+    <script src="Animations.JS"></script>
+</body>
+</html>
