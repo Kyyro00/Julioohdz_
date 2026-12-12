@@ -209,8 +209,15 @@
         }
         .dialog-image.materia-viva-image {
             aspect-ratio: 1.8;
-            background-position: center 25%;
+            background-position: center;
             background-size: cover;
+        }
+        .project-dialog.materia-viva-dialog .dialog-copy {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            background: linear-gradient(0deg, rgba(17,17,16,.92), rgba(17,17,16,.58) 62%, transparent);
         }
         .project-card:hover .image { transform: scale(1.035); filter: brightness(.8); }
         .project-card .image::after {
@@ -506,6 +513,7 @@
             .featured-grid, .work-grid { grid-template-columns: 1fr; gap: 13px; }
             .project-card .image, .work-grid .project-card .image { aspect-ratio: 1.22; }
             .project-card [data-media="materiaViva"] { height: auto; aspect-ratio: 1.22; }
+            .dialog-image.materia-viva-image { aspect-ratio: 1.4; }
             .section-heading { align-items: end; }
             .section-heading .text-link { font-size: 8px; }
             .statement { padding-top: 90px; padding-bottom: 100px; }

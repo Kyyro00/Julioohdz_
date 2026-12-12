@@ -196,7 +196,9 @@
             card.addEventListener("click", () => {
                 const image = window.siteMedia[card.dataset.image];
                 const dialogImage = document.getElementById("dialog-image");
-                dialogImage.classList.toggle("materia-viva-image", card.dataset.image === "materiaViva");
+                const isMateriaViva = card.dataset.image === "materiaViva";
+                dialogImage.classList.toggle("materia-viva-image", isMateriaViva);
+                document.querySelector(".project-dialog").classList.toggle("materia-viva-dialog", isMateriaViva);
                 dialogImage.style.backgroundImage = image.background;
                 document.getElementById("dialog-title").textContent = card.dataset.title;
                 document.getElementById("dialog-kind").textContent = card.dataset.kind;
