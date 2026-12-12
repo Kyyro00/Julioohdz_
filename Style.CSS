@@ -217,7 +217,8 @@
             right: 0;
             bottom: 0;
             left: 0;
-            background: linear-gradient(0deg, rgba(17,17,16,.92), rgba(17,17,16,.58) 62%, transparent);
+            background: transparent;
+            text-shadow: 0 1px 5px rgba(0,0,0,.8);
         }
         .project-card:hover .image { transform: scale(1.035); filter: brightness(.8); }
         .project-card .image::after {
