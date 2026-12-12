@@ -208,8 +208,8 @@
             aspect-ratio: auto;
         }
         .dialog-image.materia-viva-image {
-            aspect-ratio: 1.5;
-            background-position: center 20%;
+            aspect-ratio: 1.8;
+            background-position: center 35%;
             background-size: cover;
         }
         .project-card:hover .image { transform: scale(1.035); filter: brightness(.8); }
