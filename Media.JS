@@ -8,6 +8,7 @@ const mediaAssets = {
         fallback: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1500&q=85"
     },
     materiaViva: {
+        path: "Media/pueblo.jpeg",
         fallback: "https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1200&q=85"
     },
     luzDeNoche: {
