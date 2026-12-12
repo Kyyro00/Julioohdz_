@@ -195,7 +195,9 @@
         document.querySelectorAll(".project-card").forEach((card) => {
             card.addEventListener("click", () => {
                 const image = window.siteMedia[card.dataset.image];
-                document.getElementById("dialog-image").style.backgroundImage = image.background;
+                const dialogImage = document.getElementById("dialog-image");
+                dialogImage.classList.toggle("materia-viva-image", card.dataset.image === "materiaViva");
+                dialogImage.style.backgroundImage = image.background;
                 document.getElementById("dialog-title").textContent = card.dataset.title;
                 document.getElementById("dialog-kind").textContent = card.dataset.kind;
                 document.getElementById("dialog-description").textContent = card.dataset.description;

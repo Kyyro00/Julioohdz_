@@ -203,12 +203,20 @@
             background-position: center;
             background-size: cover;
         }
+        .project-card [data-media="materiaViva"],
+        .dialog-image.materia-viva-image {
+            background-position: center 40%;
+            background-size: 110% auto;
+        }
         .project-card:hover .image { transform: scale(1.035); filter: brightness(.8); }
         .project-card .image::after {
             position: absolute;
             inset: 35% 0 0;
             background: linear-gradient(0deg, rgba(0,0,0,.68), transparent);
             content: "";
+        }
+        .project-card [data-media="materiaViva"]::after {
+            background: linear-gradient(0deg, rgba(0,0,0,.2), transparent);
         }
         .project-copy {
             position: absolute;
