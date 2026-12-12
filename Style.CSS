@@ -203,12 +203,14 @@
             background-position: center;
             background-size: cover;
         }
-        .project-card [data-media="materiaViva"],
-        .dialog-image.materia-viva-image {
-            background-position: center 40%;
-            background-size: 140% auto;
+        .project-card [data-media="materiaViva"] {
+            height: 100%;
+            aspect-ratio: auto;
         }
-        .dialog-image.materia-viva-image { background-position: center 50%; }
+        .dialog-image.materia-viva-image {
+            background-position: center;
+            background-size: cover;
+        }
         .project-card:hover .image { transform: scale(1.035); filter: brightness(.8); }
         .project-card .image::after {
             position: absolute;
@@ -502,6 +504,7 @@
             .work-section { padding-bottom: 100px; }
             .featured-grid, .work-grid { grid-template-columns: 1fr; gap: 13px; }
             .project-card .image, .work-grid .project-card .image { aspect-ratio: 1.22; }
+            .project-card [data-media="materiaViva"] { height: auto; aspect-ratio: 1.22; }
             .section-heading { align-items: end; }
             .section-heading .text-link { font-size: 8px; }
             .statement { padding-top: 90px; padding-bottom: 100px; }
